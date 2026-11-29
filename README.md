@@ -24,7 +24,7 @@ window.SQUAD_CIRCLE = {
   members: [
     { id: "123456789", name: "朋友A" },
   ],
-  defaults: { days: 0, min: 5 },
+  defaults: { days: 0, min: 2 },
   autoRun: true,
 };
 ```

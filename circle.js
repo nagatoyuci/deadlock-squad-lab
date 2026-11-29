@@ -23,7 +23,7 @@ window.SQUAD_CIRCLE = {
   ],
   defaults: {
     days: 0,          // 0 = 全部历史；可选 7 / 30 / 90
-    min: 5,           // 最少共同场次
+    min: 2,           // 最少共同场次
     // size: 6,       // 组合人数上限：2 / 3 / 4 / 6
     // kind: "inclusive",
   },

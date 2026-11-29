@@ -1,9 +1,9 @@
 // 预设圈子：打开页面时自动填入并（可选）自动分析。
 // Preset circle: filled into the page on load; optionally analyzed automatically.
 //
-// - anchor：锚点（你自己）。所有统计都以锚点的比赛记录为基础。
-// - members：圈子成员。Lineup splits 默认勾选前 5 个，Adjusted impact 模型使用前 10 个。
-//   留空则自动用场次最多的队友。
+// - anchor + members 一起构成圈子（最多 12 人）。anchor 只是列表第一个，没有特殊地位：
+//   页面默认是"Whole circle"视角，统计所有 ≥2 名成员同队的对局；
+//   每个人可在顶部"Viewing as"选自己，链接会变成 ?me=<ID>，方便收藏。
 // - id：Deadlock Account ID 或 SteamID64 都可以。name 可选，用作显示名。
 // - 注意：这个文件会随页面公开发布，只放愿意公开的 ID。
 window.SQUAD_CIRCLE = {
